@@ -16,40 +16,11 @@
 
 ## 🛠 Tech Stack
 
-**Languages**
-- Python
-- TypeScript
+**Languages**: Python, TypeScript
 
-**AI Engineering**
-- RAG Architecture
-- LLM Integration
-- Vector Search
-- Prompt Engineering
+**AI Engineering**: RAG Architecture, LLM Integration, Vector Search, Prompt Engineering
 
-**Backend**
-- FastAPI
-- NestJS
-- MongoDB
-- Pinecone
-
-**DevOps**
-- Docker
-- Git
-- Linux
-
----
-
-## 🚀 Featured Project
-
-### AI Multi-Model RAG Server
-Hybrid AI system combining:
-- FastAPI AI core
-- Gemini (remote LLM)
-- Ollama (local LLM)
-- Pinecone vector database
-- NestJS orchestration backend
-- MongoDB chat history
-- Dockerized deployment
+**Backend**: FastAPI, NestJS, MongoDB, Pinecone
 
 ---
 
